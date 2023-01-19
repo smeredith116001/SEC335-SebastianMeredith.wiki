@@ -1,4 +1,4 @@
-Passive Recon
+**Passive Recon**
 
 Finding Networks to Scan
 
@@ -16,7 +16,7 @@ Relevant Data such as
 
 Information on the targets' domain names and IP addresses
 
-Tool Usage 
+**Tool Usage **
 
 Using websites like
 
