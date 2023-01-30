@@ -46,3 +46,9 @@ Deliverable 3.  So, you notice we target the file /dev/tcp/thehostip/thetcpport.
 
 
 I found that you can use this file to echo some text into the host's post and see if it was successful, that way you are able to tell if the port is active and open on the network 
+
+
+Part 2 
+sudo nmap 10.0.17.54 -sV -p 135,139,445,3389
+
+sudo nmap 10.0.17.54 -A -p 135,139,445,3389
