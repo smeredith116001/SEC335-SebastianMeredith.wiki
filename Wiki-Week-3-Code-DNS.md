@@ -40,3 +40,15 @@ for host in $(cat $hostfile); do
     done
 
  done
+
+
+SECOND SECTION
+
+
+sudo nmap -R -Pn --open 10.0.5.0/24 -p 53 -oG - | awk '/Up$/{print $2}' | sudo tee -a dns-servers2.txt
+
+sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22 | grep "local" | awk {'print $5","$6'}.
+
+cat zt.txt | grep -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' | awk {'print $1","$5} | grep -v ";"
+
+
