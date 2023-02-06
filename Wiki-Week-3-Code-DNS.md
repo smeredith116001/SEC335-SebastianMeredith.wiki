@@ -1,6 +1,10 @@
-
+FIRST SECTION
 
 [Class Activity Script 1](https://github.com/smeredith116001/SEC335-SebastianMeredith/wiki/Class-Activity-Script)
+
+
+
+SECTION SECTION 
 
 #!/bin/bash
 
@@ -46,7 +50,7 @@ for host in $(cat $hostfile); do
  done
 
 
-SECOND SECTION
+THRID SECTION NMAP COMMANDS
 
 
 sudo nmap -R -Pn --open 10.0.5.0/24 -p 53 -oG - | awk '/Up$/{print $2}' | sudo tee -a dns-servers2.txt
