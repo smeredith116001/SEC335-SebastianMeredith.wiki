@@ -1,6 +1,8 @@
 
 
-[Class Activity Script 1](https://github.com/smeredith116001/SEC335-SebastianMeredith/wiki/Class-Activity-Script)#!/bin/bash
+[Class Activity Script 1](https://github.com/smeredith116001/SEC335-SebastianMeredith/wiki/Class-Activity-Script)
+
+#!/bin/bash
 
 hostfile=$1
 
