@@ -1,3 +1,6 @@
+Reflection: 
+This lab taught a lot of skills on how to crack passwords. I had some trouble initially on finding directories as well as parsing any of the password files to ensure I got the right password. It took a little while to get the right directory but once I had it going it was a lot easier to work with. I find that the hydra command is the best way to go and the program that I know how to use the best so far
+
 In this lab, we explore how to look at a website and its directories to find out the passwords of specific users 
 
 
