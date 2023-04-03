@@ -40,5 +40,11 @@ User Flag
 ![image](https://user-images.githubusercontent.com/63372239/229387351-adecd56d-489d-4460-8abf-4cc110e94687.png)
 
 
+Sysmain Prevention
 
+The best way I can see to prevent anything like this from happening is to prevent any SQL inputs into the text section of the login. I was able to find the box pretty quickly and that could also be hardened but regardless that I was able to do a simple SQL injection to gain root access shows that their needs to be a limit on what characters can be inputted to the database
+
+Reflection
+
+This lab was very enjoyable as I felt it tested the new SQL skills I learned in a way that wasn't too complicated but still gave enough of a challenge to make apply the skills I just learned. I found that this lab also demonstrated how vulnerable systems are when inputs like these are allowed and gives a lot of perspective as to why SQL injection is such a high level cyber threat 
 
