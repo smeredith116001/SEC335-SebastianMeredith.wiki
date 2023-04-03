@@ -29,3 +29,16 @@ I then just decoded the hash via a program
 ![image](https://user-images.githubusercontent.com/63372239/229387037-2c20571e-7720-4922-9f8c-0772627cfafe.png)
 
 
+Then I simply SSH'ed into the box (Note because its a windows machine the user to enter is Administrator not root)
+
+And then I cat the root flag as well as moving users to cat a user flag 
+
+![image](https://user-images.githubusercontent.com/63372239/229387202-00ddee4b-ba79-408e-a78c-7143932eee0e.png)
+ 
+User Flag 
+
+![image](https://user-images.githubusercontent.com/63372239/229387351-adecd56d-489d-4460-8abf-4cc110e94687.png)
+
+
+
+
